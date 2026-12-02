@@ -1,0 +1,66 @@
+/* ============================================================
+   Position Xero: /sign-up, card sign-up with Paystack (2 December 2026).
+   Loaded after get-started.css on public/sign-up.html only, which reuses
+   the onboarding form's steps, tiles and fields. Same rules: colours and
+   fonts come only from tokens.css, and lemon (btn--go) is for the one
+   action on screen: the pay button, or the USD WhatsApp button while the
+   form is hidden, or "Send us your details" once paid.
+   Phones first: no reading text under 16px at 390px, 48px tap targets.
+   Bump ?v= on public/sign-up.html when this file changes.
+   ============================================================ */
+
+.su-col { display: grid; gap: 20px; min-width: 0; }
+@media (min-width: 640px) { .su-col { gap: 24px; } }
+
+/* Recommended tag on the Standard tile */
+.su-rec {
+  display: inline-block; margin-left: 6px; padding: 3px 8px; border-radius: 999px; vertical-align: 3px;
+  background: var(--action); color: var(--navy); font: 700 13px/1.2 var(--font-body); letter-spacing: 0;
+}
+
+/* what you pay, under the package choice */
+.su-sum {
+  margin: 0 0 20px; padding: 14px 16px; border-radius: 14px;
+  background: var(--highlight); box-shadow: inset 4px 0 0 var(--navy);
+  font-size: 17px; line-height: 1.5;
+}
+
+/* the agreement in short */
+.su-terms { margin: 0 0 14px; padding-left: 1.2em; display: grid; gap: 8px; font-size: 17px; line-height: 1.5; }
+.su-full { margin: 0 0 20px; font-size: 16px; }
+.su-error {
+  margin: 0 0 14px; padding: 12px 14px; border-radius: 12px;
+  background: var(--on-accent); box-shadow: inset 0 0 0 2.5px var(--ink);
+  font-weight: 700; font-size: 16px; line-height: 1.45;
+}
+.su-error a { color: var(--ink); }
+.su-pay-busy { opacity: .7; pointer-events: none; }
+
+/* outside South Africa: WhatsApp instead of the rand card form */
+.su-usd {
+  padding: 22px 20px; border-radius: 20px;
+  background: var(--navy); color: var(--on-accent);
+}
+@media (min-width: 640px) { .su-usd { padding: 28px 30px; } }
+.su-usd__title { font: var(--display-weight) clamp(24px, 6vw, 30px)/1.1 var(--font-display); letter-spacing: var(--display-track); margin: 0 0 10px; }
+.su-usd p { margin: 0 0 18px; color: var(--frost); font-size: 17px; line-height: 1.5; }
+.su-usd__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.su-link {
+  min-height: 48px; padding: 0; border: 0; background: none; cursor: pointer;
+  color: var(--on-accent); font: 700 17px/1.3 var(--font-body);
+  text-decoration: underline; text-decoration-color: var(--glacier); text-underline-offset: 4px;
+}
+.su-usd :focus-visible { outline-color: var(--on-accent); }
+
+.su-noscript {
+  margin: 0; padding: 16px 18px; border-radius: 14px;
+  background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); font-size: 17px;
+}
+
+/* paid */
+.su-done { padding-bottom: 26px; }
+.su-done:focus { outline: none; }
+.su-done .gs-h::before { content: none; }
+.su-done__lede, .su-done__next { margin: 0 0 12px; font-size: 17px; line-height: 1.5; }
+.su-done .btn--go { width: 100%; }
+@media (min-width: 640px) { .su-done .btn--go { width: auto; } }

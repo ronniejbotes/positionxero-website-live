@@ -170,6 +170,18 @@ Owner, 18 Nov 2026: "something we send new clients where they can send us inform
 - **FormSubmit:** `enctype="multipart/form-data"`, plain POST (files cannot go by AJAX). Its documentation (checked 18 Nov 2026): uploads are native, several file inputs are allowed, and **all files together must stay under 10 MB**. So: one logo input plus three photo inputs, a running total and a block over 10 MB in `get-started.js`, a link field and the WhatsApp number for bigger sets. FormSubmit also says `_autoresponse` does not send when `_captcha` is false (true of `/contact` too), so the thank-you page carries the same message.
 - **Never on this page:** prices (they change by date through `special.js`), the word "free", guarantees of any result, and any field for passwords, ID numbers or bank details. The page tells clients we invite them or do access on a call.
 
+## Card sign-up with Paystack, `/sign-up` (2 December 2026)
+
+Owner, 2 Dec 2026: "our paystack thing has been verified and approved for position xero ... when people pick a package it does the paystack thing, I dont want to have to chase after money each month. We can also have them sign a contract or something on the website and agree to terms and conditions etc". Task T-90 step 3 in the plan folder.
+
+- **Files:** `public/sign-up.html` (noindex, not in the sitemap), `public/css/sign-up.css` (on top of `get-started.css`), `public/js/sign-up.js` (both `?v=20261202`), and `public/subscription-agreement.html` (the "contract", indexed, in the sitemap; `/terms` 7A and section 6 and `/privacy` section 2 and 4 point to it).
+- **Links:** `/sign-up?package=minimum|standard|growth|full-house&billing=monthly|yearly`.
+- **How it pays:** each package and billing is a Paystack plan; `PAYSTACK_KEY` (public key) and `PLANS` (plan codes) sit at the top of `sign-up.js`. Paystack's inline popup (`js.paystack.co/v2/inline.js`, loaded only on the pay click) starts the subscription with `planCode`: first payment now, then every month or year on that date. Card only. Until the key and codes are filled in, the pay button says card sign-up opens soon and offers WhatsApp.
+- **The agreement:** the tick is required; the version (`AGREEMENT` in `sign-up.js`), the time, name and business go with the payment as Paystack metadata (`custom_fields`), and FormSubmit AJAX emails hello@ twice: "Sign-up started (going to pay)" and "PAID sign-up" with the Paystack reference. A new agreement version: change the page, its version line and `AGREEMENT` together, and email existing clients 30 days before (agreement section 14).
+- **US dollars:** Paystack South Africa charges in rand only, and the owner's dollar prices are the rand prices divided by 10, so `html.px-usd` visitors see a WhatsApp route first, with "I'm in South Africa: pay in rand" one tap away.
+- **After paying:** "Send us your details" opens `/get-started?...&signup=paid`, which fills in package, billing, business, name, cell and email from sessionStorage `px-signup` and adds the Paystack reference to the email.
+- **1 February 2027 (T-91):** new plans at the new prices, new codes in `PLANS`, new prices in `PKG` and the HTML; existing subscribers stay on their old plans (they keep their price).
+
 ## The free audit intake overlay
 
 Clicking any link to `/free-audit` opens a full-screen eight-step intake, built in `public/css/style.css` (section 15) and appended to `public/js/main.js` as one IIFE. The CTAs stay real anchors: the click is only intercepted on an unmodified primary click, so modified clicks, crawlers and no-JS visitors still reach the `/free-audit` page.

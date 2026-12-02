@@ -61,6 +61,25 @@
     }
   } catch (e) { /* no URLSearchParams: the visitor picks it */ }
 
+  /* Paid on /sign-up (2 December 2026): fill in what they already gave us,
+     and carry the Paystack reference into the email. Never overwrites. */
+  try {
+    var su = JSON.parse(sessionStorage.getItem('px-signup') || 'null');
+    if (su && /[?&]signup=paid\b/.test(window.location.search)) {
+      var setRadio = function (n, v) { var r = form.querySelector('input[name="' + n + '"][value="' + v + '"]'); if (r) r.checked = true; };
+      var setText = function (id, v) { var el = document.getElementById(id); if (el && !el.value && v) el.value = v; };
+      if (LEVELS[su.package]) setRadio('Package', su.package);
+      if (su.billing === 'Monthly' || su.billing === 'Yearly') setRadio('Billing', su.billing);
+      setText('gs-business', su.business); setText('gs-name', su.name);
+      setText('gs-cell', su.cell); setText('gs-email', su.email);
+      if (su.ref) {
+        var ref = document.createElement('input');
+        ref.type = 'hidden'; ref.name = 'Paid on sign-up (Paystack reference)'; ref.value = su.ref;
+        form.appendChild(ref);
+      }
+    }
+  } catch (e) {}
+
   function update() {
     var level = LEVELS[pkg()] || 0;
     var i, els;
