@@ -29,12 +29,12 @@
   var form = document.getElementById('suForm');
   if (!form) return;
 
-  var PAYSTACK_KEY = ''; /* public key (pk_live_...), safe to publish */
+  var PAYSTACK_KEY = 'pk_live_71984530968587caaff91fe7ecd96b26cfb99a7a'; /* public key (pk_live_...), safe to publish */
   var PLANS = {          /* Paystack plan codes (PLN_...) */
-    'minimum-monthly': '', 'minimum-yearly': '',
-    'standard-monthly': '', 'standard-yearly': '',
-    'growth-monthly': '', 'growth-yearly': '',
-    'full-house-monthly': '', 'full-house-yearly': ''
+    'minimum-monthly': 'PLN_4uxy070to7csvsy', 'minimum-yearly': 'PLN_ah3gzdiz5xcjttx',
+    'standard-monthly': 'PLN_xdwq81w9mlgg7uf', 'standard-yearly': 'PLN_lgrol5d8a132n0n',
+    'growth-monthly': 'PLN_ali98syi1flve0r', 'growth-yearly': 'PLN_bcmorgx5vym6zmr',
+    'full-house-monthly': 'PLN_55z2s2mp8kh2sbk', 'full-house-yearly': 'PLN_ozqf27z49whlm48'
   };
   var AGREEMENT = 'Subscription agreement v1 (2 December 2026)';
   var PKG = {

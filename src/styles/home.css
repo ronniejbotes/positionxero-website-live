@@ -528,6 +528,8 @@ b { font-weight: inherit; }
 .spec__label { display: block; font-size: 16px; line-height: 1.3; color: var(--tint-2); margin-top: 6px; }
 .pk__go { display: grid; }
 @media (min-width: 640px) { .pk__go { justify-content: start; } .pk__go .btn--block { width: auto; } }
+.pk__ask { margin: 12px 0 0; font-size: 16px; line-height: 1.4; }
+.pk__ask a { font-weight: 700; text-underline-offset: 4px; }
 .pk__more { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; font-weight: 700; margin: 0 0 12px; min-height: 44px; }
 .pk__more::-webkit-details-marker { display: none; }
 .pk__more::after { content: "+"; font-size: 20px; line-height: 1; }

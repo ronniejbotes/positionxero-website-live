@@ -74,6 +74,10 @@ function setBilling(mode) {
   document.querySelectorAll('.shop a[data-wa-monthly]').forEach((a) => {
     a.href = waInCurrency(mode === 'yearly' ? a.dataset.waYearly : a.dataset.waMonthly);
   });
+  /* card sign-up (2 Dec 2026): the Sign up buttons open /sign-up on the billing on screen */
+  document.querySelectorAll('.shop a[data-signup-monthly]').forEach((a) => {
+    a.href = mode === 'yearly' ? a.dataset.signupYearly : a.dataset.signupMonthly;
+  });
 }
 toggles.forEach((t) => t.addEventListener('click', (event) => {
   const b = event.target.closest('[data-billing]');
