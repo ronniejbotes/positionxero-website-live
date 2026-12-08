@@ -81,6 +81,7 @@ These used to be HTML comments inside the old homepage (now `experience.html`) a
 - Avoid: delve, leverage as a verb, robust, seamless, "Here's the thing", "At the end of the day", "It's worth noting", "In today's", "dive into", rule-of-three padding, one-word dramatic paragraphs.
 - **British spelling** throughout: optimise, specialise, analyse, behaviour, organisation. Exceptions are schema.org property names such as `hiringOrganization`, which must stay as the spec defines them.
 - House voice: direct, plain, specific. Short sentences mixed with long. No hype, no exclamation marks, no emoji.
+- **How we build, in one phrase (owner, 8 December 2026):** our sites are "coded by hand from our own designs", or just "coded by hand" where the designs are already named close by. Not "coded from scratch" and not "built from our designs" (the two phrases the site mixed from 14 November to 8 December). Keep the no-template, no-page-builder point wherever it appears.
 
 Check before shipping:
 
