@@ -2,7 +2,7 @@
 
 > Position Xero builds websites for South African businesses. The website is built free, in code, and goes live within 7 days; the business then pays a monthly package for hosting and care: Minimum R499, Standard R999 (includes SEO, blog posts and Google Business Profile management), Growth R1,499 or Full House R4,999 a month. No contract. Based in Centurion, Gauteng.
 
-> Last updated: 2026-11-22
+> Last updated: 2026-12-08
 
 ## Built free, then one monthly price
 
@@ -28,7 +28,7 @@
 
 ## Key pages
 
-- Website packages (the four packages compared): https://www.positionxero.com/packages
+- Website packages (the four pay-monthly packages compared): https://www.positionxero.com/packages
 - Our work (sites we built, each with a desktop and a phone view): https://www.positionxero.com/work
 - Web developers in South Africa: https://www.positionxero.com/web-design-south-africa
 - Web design in Pretoria and Centurion: https://www.positionxero.com/web-design-pretoria
@@ -52,6 +52,7 @@
 
 ## Guides
 
+- Pay Monthly Websites in South Africa: What to Check: https://www.positionxero.com/blog/pay-monthly-website-south-africa
 - Changing Web Designer? How to Move Your Site: https://www.positionxero.com/blog/move-website-domain-email
 - Need a Website If You Have a Facebook Page?: https://www.positionxero.com/blog/website-or-facebook-page
 - .co.za or .com: Which Domain Should You Use?: https://www.positionxero.com/blog/co-za-or-com
