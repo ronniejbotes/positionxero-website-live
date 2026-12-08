@@ -6,3 +6,5 @@ reference/
 
 # Local copies written by public/api/form.php when tested on localhost
 px-form-submissions/
+# The form mailbox password, written by public/api/form-setup.php when tested locally
+px-form-config.php

@@ -23,6 +23,11 @@
    (deploys replace public_html; that folder stays), so a lead is never lost
    if an email does not arrive. Attached files are not kept there.
 
+   Sending: through smtp.hostinger.com, logged in as the mailbox set up once
+   at /api/form-setup.php (see px-mail.php), so Hostinger DKIM-signs it.
+   Without that, or if SMTP fails, PHP mail(), which went to spam on the
+   first test (8 Dec 2026).
+
    On localhost nothing is emailed: the message is written to that folder as
    an .eml file instead (php -S 127.0.0.1:8850 -t dist, or -t public). */
 
@@ -175,10 +180,14 @@ $html = '<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-seri
   . '<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;border:1px solid #e5e5e5;max-width:720px">' . $rows . '</table>'
   . '<p style="color:#666;font-size:12px;margin-top:12px">' . htmlspecialchars($foot, ENT_QUOTES) . '</p></body></html>';
 
+require __DIR__ . '/px-mail.php';
+$cfg = px_config(); /* set: send through smtp.hostinger.com as that mailbox (DKIM-signed) */
+$fromAddr = $cfg !== null ? (string)$cfg['smtp_user'] : PX_FROM;
+
 $mixed = 'pxm-' . bin2hex(random_bytes(12));
 $alt = 'pxa-' . bin2hex(random_bytes(12));
 $headers = [
-  'From: ' . px_header_word(PX_FROM_NAME) . ' <' . PX_FROM . '>',
+  'From: ' . px_header_word(PX_FROM_NAME) . ' <' . $fromAddr . '>',
   'MIME-Version: 1.0',
   'Content-Type: multipart/mixed; boundary="' . $mixed . '"',
   'X-Mailer: positionxero.com form',
@@ -200,18 +209,30 @@ $body .= "--$mixed--\r\n";
 
 /* ---- keep a copy, then send ---- */
 $store = px_store_dir($local);
-if ($local) {
+$sent = false;
+$via = '';
+$smtpError = '';
+if ($cfg !== null) {
+  $message = 'Date: ' . date('r') . "\r\nMessage-ID: <" . bin2hex(random_bytes(12)) . "@positionxero.com>\r\nTo: " . PX_TO
+    . "\r\nSubject: " . px_header_word($subject) . "\r\n" . implode("\r\n", $headers) . "\r\n\r\n" . $body;
+  $sent = px_smtp_send($cfg, PX_TO, $message, $smtpError);
+  $via = 'smtp';
+}
+if (!$sent && $local) {
   $sent = $store !== null && file_put_contents($store . '/' . date('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.eml',
     'To: ' . PX_TO . "\r\nSubject: " . px_header_word($subject) . "\r\n" . implode("\r\n", $headers) . "\r\n\r\n" . $body) !== false;
-} else {
+  $via = 'eml';
+} elseif (!$sent) {
+  /* no mailbox set up yet, or SMTP failed: PHP mail(), unsigned, which may land in spam */
   $hs = implode("\r\n", $headers);
   $sj = px_header_word($subject);
-  $sent = @mail(PX_TO, $sj, $body, $hs, '-f' . PX_FROM);
+  $sent = @mail(PX_TO, $sj, $body, $hs, '-f' . $fromAddr);
   if (!$sent) $sent = @mail(PX_TO, $sj, $body, $hs);
+  $via = $via === 'smtp' ? 'mail (smtp failed)' : 'mail';
 }
 if ($store !== null) {
   @file_put_contents($store . '/' . date('Y-m') . '.jsonl', json_encode([
-    'time' => date('c'), 'sent' => $sent, 'subject' => $subject, 'page' => $page,
+    'time' => date('c'), 'sent' => $sent, 'via' => $via, 'smtp_error' => $smtpError, 'subject' => $subject, 'page' => $page,
     'fields' => $fields, 'files' => array_map(fn($f) => $f['name'] . ' (' . $f['size'] . ' bytes)', $files),
   ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n", FILE_APPEND | LOCK_EX);
 }
