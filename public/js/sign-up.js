@@ -12,7 +12,7 @@
      No card detail ever touches this site.
    - The agreement tick is required. Its acceptance (agreement version, the
      time, name, business) travels with the payment as Paystack metadata,
-     and a copy goes to hello@ through FormSubmit, once when the visitor
+     and a copy goes to hello@ through /api/form.php, once when the visitor
      goes to pay (an abandoned sign-up is a lead) and once when Paystack
      confirms the payment.
    - Visitors shown US dollar prices (html.px-usd, set by the currency head
@@ -44,7 +44,7 @@
     'full-house': { name: 'Full House', monthly: 4999, yearly: 54989 }
   };
   var WA = 'https://wa.me/27662412155?text=';
-  var FORMSUBMIT = 'https://formsubmit.co/ajax/hello@positionxero.com';
+  var FORMSUBMIT = '/api/form.php'; /* our own handler, public/api/form.php (FormSubmit went down 8 Dec 2026) */
 
   var sum = form.querySelector('[data-su-sum]');
   var err = form.querySelector('[data-su-error]');

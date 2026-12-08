@@ -3,3 +3,6 @@ dist/
 .DS_Store
 reference/
 .migration/
+
+# Local copies written by public/api/form.php when tested on localhost
+px-form-submissions/

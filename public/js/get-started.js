@@ -1,6 +1,6 @@
 /* Position Xero: /get-started, the onboarding form (18 November 2026).
    Everything here is optional: without it every section shows, each package
-   section carries its own label, and the form still posts to FormSubmit.
+   section carries its own label, and the form still posts to /api/form.php.
    - ?package=minimum|standard|growth|full-house picks the package
    - package sections show for the chosen package and up ([data-min-level])
    - small follow-up questions show only when they apply ([data-when],
@@ -8,7 +8,7 @@
    - anything hidden is disabled, so it never blocks the form or lands in the
      email as an empty row; empty optional fields are left out at send time
    - the mailbox count follows the package
-   - FormSubmit takes 10 MB of files per submission, all inputs together:
+   - /api/form.php takes 10 MB of files per submission, all inputs together:
      the total is shown and checked before sending
    - the email subject carries the business name and package
    Bump ?v= on public/get-started.html when this file changes. */
@@ -19,7 +19,7 @@
   var LEVELS = { 'Minimum': 1, 'Standard': 2, 'Growth': 3, 'Full House': 4 };
   var SLUGS = { 'minimum': 'Minimum', 'standard': 'Standard', 'growth': 'Growth', 'full-house': 'Full House', 'fullhouse': 'Full House' };
   var MAILBOXES = { 'Minimum': 1, 'Standard': 2, 'Growth': 3, 'Full House': 5 };
-  var FILE_LIMIT = 10 * 1000 * 1000; /* FormSubmit: 10MB for all files together; decimal, to stay under it */
+  var FILE_LIMIT = 10 * 1000 * 1000; /* /api/form.php: 10MB for all files together; decimal */
 
   var subject = form.querySelector('input[name="_subject"]');
   var mailboxes = form.querySelector('[data-mailboxes]');
