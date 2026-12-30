@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Check Where Your Site Ranks on Google | Position Xero</title>
+  <meta name="description" content="Why googling yourself misleads you, what &quot;average position&quot; in Search Console really means, and how to read it for the search that matters to you." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#62A7EA" data-dark="#62A7EA" data-light="#62A7EA" />
+  <script>(function(){var r=document.documentElement,m='light';r.setAttribute('data-theme',m);var t=document.querySelector('meta[name="theme-color"]');if(t)t.setAttribute('content',t.getAttribute('data-'+m))})()</script>
+  <script>(function(){var d=document.documentElement,n=navigator,c,z='';try{c=localStorage.getItem('px-currency')}catch(e){}if(c!=='usd'&&c!=='zar'){if(/bot|crawl|spider|slurp|mediapartners|inspectiontool|googleother|bingpreview/i.test(n.userAgent||''))c='zar';else{try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(/^(Etc\/|UTC$|GMT$|UCT$|Universal$|Zulu$)/.test(z))z='';c=z?(/^Africa\/(Johannesburg|Maseru|Mbabane|Windhoek)$/.test(z)?'zar':'usd'):(/-ZA$/i.test(n.language||'')?'zar':'usd')}}d.classList.add('px-cur','px-'+c)})()</script>
+  <link rel="canonical" href="https://www.positionxero.com/blog/where-does-my-website-rank" />
+
+  <meta property="og:site_name" content="Position Xero" />
+  <meta property="og:locale" content="en_ZA" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to Check Where Your Site Ranks on Google | Position Xero" />
+  <meta property="og:description" content="Why googling yourself misleads you, what &quot;average position&quot; in Search Console really means, and how to read it for the search that matters to you." />
+  <meta property="og:url" content="https://www.positionxero.com/blog/where-does-my-website-rank" />
+  <meta property="og:image" content="https://www.positionxero.com/img/blog/where-does-my-website-rank-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Check Where Your Site Ranks on Google | Position Xero" />
+  <meta name="twitter:description" content="Why googling yourself misleads you, what &quot;average position&quot; in Search Console really means, and how to read it for the search that matters to you." />
+  <meta name="twitter:image" content="https://www.positionxero.com/img/blog/where-does-my-website-rank-og.jpg" />
+
+  <link rel="preload" href="/fonts/GeneralSans-Semibold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/tokens.css?v=20261117" />
+  <link rel="stylesheet" href="/css/site.css?v=20261122" />
+  <link rel="stylesheet" href="/css/currency.css?v=20261122" />
+  <link rel="preload" href="/js/currency.js?v=20261122" as="script" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Where does my website show on Google, and what does \"position\" mean?",
+    "description": "Why googling yourself misleads you, what \"average position\" in Search Console really means, and how to read it for the search that matters to you.",
+    "image": "https://www.positionxero.com/img/blog/where-does-my-website-rank-og.jpg",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://www.positionxero.com/#organization",
+      "name": "Position Xero",
+      "url": "https://www.positionxero.com"
+    },
+    "publisher": {
+      "@id": "https://www.positionxero.com/#organization"
+    },
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "articleSection": "SEO",
+    "keywords": [
+      "how to check my website ranking on google",
+      "seo position meaning",
+      "average position search console"
+    ],
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.positionxero.com/blog/where-does-my-website-rank"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.positionxero.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.positionxero.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Where does my website show on Google, and what does \"position\" mean?",
+        "item": "https://www.positionxero.com/blog/where-does-my-website-rank"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header__bar">
+      <a class="logo" href="/" aria-label="Position Xero home"><svg class="logo__x" viewBox="0 0 100 88" aria-hidden="true" focusable="false"><polygon points="0,0 30,0 50,30 70,0 100,0 65,44 100,88 70,88 50,58 30,88 0,88 35,44" fill="currentColor" /></svg><span class="logo__word">POSITION&nbsp;XERO</span></a>
+      <nav class="nav" aria-label="Primary"><a href="/packages">Packages</a><a href="/work">Work</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
+      <div class="site-header__actions">
+        <button type="button" class="theme-toggle theme-toggle--header" data-theme-toggle aria-pressed="true" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><mask id="px-bite-h"><rect x="-4" y="-4" width="32" height="32" fill="white"/><circle class="sunmoon__bite" cx="17.5" cy="6.5" r="7" fill="black"/></mask><circle class="sunmoon__core" cx="12" cy="12" r="8.5" fill="currentColor" mask="url(#px-bite-h)"/><g class="sunmoon__rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg></button>
+        <a class="btn btn--go btn--sm" href="https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener" data-lead-location="header" data-lead-package="none" aria-label="WhatsApp us"><svg class="i-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.06 0 1.22.88 2.39 1 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29Z"/></svg><span>WhatsApp</span></a>
+        <details class="menu">
+          <summary class="menu__btn" aria-label="Menu"><span></span><span></span><span></span></summary>
+          <nav class="menu__panel" aria-label="Menu">
+            <a href="/">Home</a>
+            <a href="/packages">Packages</a>
+            <a href="/work">Work</a>
+            <a href="/experience">Our immersive showcase</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <button type="button" class="theme-toggle theme-toggle--menu" data-theme-toggle aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><mask id="px-bite-m"><rect x="-4" y="-4" width="32" height="32" fill="white"/><circle class="sunmoon__bite" cx="17.5" cy="6.5" r="7" fill="black"/></mask><circle class="sunmoon__core" cx="12" cy="12" r="8.5" fill="currentColor" mask="url(#px-bite-m)"/><g class="sunmoon__rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><span>Dark mode</span><span class="theme-toggle__state" aria-hidden="true" data-theme-toggle-state data-on="On" data-off="Off">On</span></button>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--post" aria-labelledby="page-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Where does my website show on Google, and what does "position" mean?</li></ol></nav>
+        <p class="post-meta"><span class="post-meta__tag">SEO</span><span>Last updated: December 2026</span><span>5 min read</span></p>
+        <h1 class="page-hero__title" id="page-title">Where does my website show on Google, and what does "position" mean?</h1>
+        <p class="page-hero__lede">To see where your website really ranks, look in Google Search Console instead of searching on your own phone. Its Performance report lists the searches your site appeared for and your average position on each, taken from real people's searches rather than yours. "Position" is simply how high your link sat on the results page when someone saw it, counted from the top.</p>
+      </div>
+    </section>
+
+    <section class="page-body band--paper" aria-label="Article">
+      <div class="wrap read-grid">
+        <article class="article">
+
+      <p>That's the short answer. The rest of this post is how to read that report without fooling yourself, because the number on its own can mislead you as easily as your own search can.</p>
+      <figure class="article-figure">
+        <img src="/img/blog/places-on-google-results-page-1600.webp" srcset="/img/blog/places-on-google-results-page-800.webp 800w, /img/blog/places-on-google-results-page-1600.webp 1600w" sizes="(min-width: 1100px) 720px, calc(100vw - 32px)" width="1600" height="1765" alt="A simplified drawing of a phone results page showing ads marked as sponsored, an AI answer, map results and ordinary results" loading="lazy" decoding="async" />
+      </figure>
+      <h2>Why your own search misleads you</h2>
+      <p>If you check your ranking by typing your trade and town into Google and scrolling until you find yourself, Google isn't showing you what your customer sees. Search Console's own help says <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">search results are specific to the time, place, device and recent history of the person searching</a>.</p>
+      <p>Google spells out how. It uses <a href="https://www.google.com/search/howsearchworks/how-search-works/ranking-results/" rel="noopener">information such as your location, past Search history and Search settings</a>, and its example is that someone searching "football" in Chicago will likely see American football. It also says pages you've visited repeatedly may be moved to the top of your results. You visit your own website more than anyone. So your phone flatters you.</p>
+      <p>If you do want a quick look, search from the area you serve, on a phone, in a private window. Google's "About this result" option will also tell you whether your history shaped what you're seeing. We cover this, and what to do when a competitor sits above you, in <a href="/blog/why-competitor-ranks-higher">why a competitor shows above your business on Google</a>.</p>
+      <figure class="article-figure">
+        <img src="/img/blog/search-like-your-customers-1600.webp" srcset="/img/blog/search-like-your-customers-800.webp 800w, /img/blog/search-like-your-customers-1600.webp 1600w" sizes="(min-width: 1100px) 720px, calc(100vw - 32px)" width="1600" height="1399" alt="Checklist titled See what your customers see: search from the area you serve, on a phone, in a private window, then open Search Console&#x27;s Performance report to see the searches your site appears for" loading="lazy" decoding="async" />
+      </figure>
+      <h2>What Search Console's "average position" really means</h2>
+      <p>If Search Console isn't set up for your site yet, start with our guide to <a href="/blog/how-to-get-your-business-on-google">getting your business on Google</a>, which walks through adding your site and proving you own it. When it's connected, open the Performance report. You'll see clicks, impressions, CTR (click-through rate) and average position.</p>
+      <p>Google defines each of them carefully, and the detail matters:</p>
+      <ul>
+        <li>An <strong>impression</strong> means someone <a href="https://support.google.com/webmasters/answer/7042828?hl=en" rel="noopener">has seen, or potentially seen, a link to your site</a> in the results. Your link usually counts if it was on the page they had open, even if they didn't scroll down to it.</li>
+        <li>A <strong>click</strong> is a click that took them off Google and onto your site.</li>
+        <li><strong>Position</strong> is where your link sat compared with everything else on the page, with the top spot at the top. Each block on the page takes a position, so an AI Overview takes up its own position and every link inside it shares it. Ads don't take a position at all.</li>
+        <li><strong>Average position</strong> is the average of the topmost position your site held, across the searches where it appeared.</li>
+      </ul>
+      <p>A position is only recorded when your link gets an impression. If your page sits on a results page nobody opens, Google records no position for that search. In some views, such as comparing phone with desktop, the report shows a dash where no position was recorded. So a good-looking average can hide a lot of searches where you're never seen, and a poor average can come from lots of rare searches nobody was ever going to click.</p>
+      <p>That's why "my average position improved" isn't news on its own. It might mean you climbed. It might also mean you stopped showing for some searches where you sat low.</p>
+      <h2>How to read it for the search that matters to you</h2>
+      <p>The headline average mixes every search your site appeared for, including ones that have nothing to do with your business. Narrow it down:</p>
+      <ol>
+        <li>Open the <strong>Queries</strong> tab. This lists the actual searches people typed. Look for the ones a paying customer would use, such as your service and your area.</li>
+        <li>Click that search in the list. Google <a href="https://support.google.com/webmasters/answer/17011165" rel="noopener">filters the whole report by any row you click</a>, so the graph and totals now show only that search.</li>
+        <li>Open the <strong>Pages</strong> tab. You'll see which of your pages Google showed for it. If it's your homepage when you have a page about that exact service, that's worth fixing.</li>
+        <li>Check <strong>Countries</strong> and <strong>Devices</strong>. A South African business wants South African searches, and it's worth knowing whether your customers find you on a phone or a computer.</li>
+        <li>Use <strong>Compare</strong> to set a recent period beside an earlier period. Google suggests the Weekly or Monthly view to smooth out the difference between weekdays and weekends.</li>
+      </ol>
+      <p>You can also use <strong>+ Add filter</strong> and choose "Queries containing" to group searches that share a word, like your town or your trade.</p>
+      <p>Expect the totals to shift when you filter. Google says filtered numbers can differ because the report trims some of its data (Google calls this truncation) and because rare searches are left out to protect the people who typed them. And the newest data can be preliminary, so don't judge a change on yesterday's figures.</p>
+      <h2>Position is only a signpost</h2>
+      <p>A rank-checker tool will happily give your site a ranking number. It can't tell you whether that number ever brought in a customer. Position matters because people can't click what they don't see, but what pays your bills comes after it. Are the impressions from the searches your customers use? Are people clicking? And do those clicks turn into calls, WhatsApps and forms?</p>
+      <p>That's also how to judge anyone you pay for SEO. Google's own advice on hiring an SEO says <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" rel="noopener">no one can guarantee the top ranking on Google</a>, and suggests you ask them, "How do you measure your success?" A good answer talks about the searches that matter to your business and the enquiries they bring.</p>
+      <p>If you'd like the plain-English basics of what SEO is, read <a href="/blog/what-is-seo">what SEO is and how it helps a South African business</a>.</p>
+      <h2>How we report it</h2>
+      <p>We can't promise you a ranking, because Google decides who shows where. What we can do is show you the truth about where you stand. When we run SEO for a business, we send a report in plain English showing what we did and what Search Console says, so you can see what changed.</p>
+      <p>If you'd like someone to read your Search Console with you and tell you which searches are worth chasing, <a href="https://www.positionxero.com/seo">see how our SEO works</a> and send us a message.</p>
+        </article>
+          <aside class="side" aria-label="Website packages">
+            <p class="side__k">Website packages</p>
+            <a class="btn btn--go btn--block" href="https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener" data-lead-location="blog-where-does-my-website-rank-aside" data-lead-package="none"><svg class="i-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.06 0 1.22.88 2.39 1 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29Z"/></svg><span>WhatsApp us</span></a>
+            <a class="link" href="/packages">See the packages <svg class="i-arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          </aside>
+      </div>
+    </section>
+
+    <section class="final" id="start" aria-labelledby="start-title">
+      <div class="wrap">
+        <h2 class="final__title" id="start-title">Want a website built for you?</h2>
+        <div class="final__row">
+          <p class="final__text">Send us a WhatsApp with your business name and what you do.</p>
+          <div>
+            <div class="final__actions">
+              <a class="btn btn--go btn--lg" href="https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20to%20get%20my%20business%20website%20started." target="_blank" rel="noopener" data-lead-location="blog-where-does-my-website-rank" data-lead-package="none"><svg class="i-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.06 0 1.22.88 2.39 1 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.29Z"/></svg><span>WhatsApp us</span></a>
+              <a class="link" href="/packages">See the packages <svg class="i-arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+            </div>
+            <p class="final__phone">Prefer to phone? <a href="tel:+27662412155" data-lead-location="blog-where-does-my-website-rank" data-lead-package="none">+27 66 241 2155</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo" href="/" aria-label="Position Xero home"><svg class="logo__x" viewBox="0 0 100 88" aria-hidden="true" focusable="false"><polygon points="0,0 30,0 50,30 70,0 100,0 65,44 100,88 70,88 50,58 30,88 0,88 35,44" fill="currentColor" /></svg><span class="logo__word">POSITION&nbsp;XERO</span></a>
+          <p>Websites built and looked after for South African businesses.</p>
+          <p>Centurion, Gauteng</p>
+        </div>
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <p class="site-footer__head">Website</p>
+            <a href="/packages">Website packages</a>
+            <a href="/work">Our work</a>
+            <a href="/experience">Our immersive showcase</a>
+            <a href="/how-we-work">How we work</a>
+            <a href="/faq">FAQ</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Web design</p>
+            <a href="/web-design-south-africa">Web developers South Africa</a>
+            <a href="/web-design-pretoria">Web design Pretoria &amp; Centurion</a>
+            <a href="/web-design-johannesburg">Web design Johannesburg</a>
+            <a href="/web-design-prices-south-africa">Web design prices</a>
+            <a href="/free-website-vs-website-builder">Free builder or coded site</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">SEO</p>
+            <a href="/seo-south-africa">SEO company South Africa</a>
+            <a href="/seo-pretoria">SEO Pretoria &amp; Centurion</a>
+            <a href="/seo-johannesburg">SEO Johannesburg</a>
+            <a href="/seo">SEO packages</a>
+            <a href="/ai-seo-south-africa">AI SEO</a>
+            <a href="/blog/">Blog</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Company</p>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/cognexa">Cognexa</a>
+            <a href="/careers/">Careers</a>
+            <a href="https://www.instagram.com/positionxero" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/profile.php?id=61596318826336" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.tiktok.com/@positionxero" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.linkedin.com/company/position-xero/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.sortlist.com/agency/position-xero" target="_blank" rel="noopener">Sortlist</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> Position Xero &middot; Centurion, Gauteng, South Africa &middot; <a href="tel:+27662412155" data-lead-location="footer" data-lead-package="none">+27 66 241 2155</a></p>
+        <p class="site-footer__legal"><a href="/privacy">Privacy Policy</a> <a href="/terms">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/theme.js?v=20261112" defer></script>
+  <script src="/js/site.js?v=20261112" defer></script>
+  <script src="/js/currency.js?v=20261122"></script>
+</body>
+</html>
